@@ -13,8 +13,8 @@ L:SetWarningLocalization({
 })
 
 L:SetOptionLocalization({
-	specWarnShip	= "Показывать спецпредупреждение при вызове Проклятого корабля 'Вазувий'",
-	specWarnGolg	= "Показывать спецпредупреждение при появлении Голганарра"
+	specWarnShip	= "Спецпредупреждение о вызове Проклятого корабля 'Вазувий'",
+	specWarnGolg	= "Спецпредупреждение о появлении Голганарра"
 })
 
 L:SetMiscLocalization({
